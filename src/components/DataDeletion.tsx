@@ -14,7 +14,7 @@ export default function DataDeletion({ onBackToHome }: DataDeletionProps) {
   return (
     <LegalPage
       title="Delete your account and data"
-      updated="15 November 2026"
+      updated="4 December 2026"
       onBackToHome={onBackToHome}
       intro={
         <p>
