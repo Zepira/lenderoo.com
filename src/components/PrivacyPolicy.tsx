@@ -12,7 +12,7 @@ export default function PrivacyPolicy({ onBackToHome }: PrivacyPolicyProps) {
   return (
     <LegalPage
       title="Privacy policy"
-      updated="15 November 2026"
+      updated="4 December 2026"
       onBackToHome={onBackToHome}
       intro={
         <p>
@@ -57,8 +57,8 @@ export default function PrivacyPolicy({ onBackToHome }: PrivacyPolicyProps) {
         </List>
         <P>
           We don't collect your location, date of birth or payment details. Lenderoo has no analytics and no
-          crash-reporting tools. The only third-party code that collects anything about your device is Google's ad
-          software, described under <A href="#ads">Ads</A>.
+          crash-reporting tools of its own. The only third-party code that collects anything about your device is
+          Google's ad software, described under <A href="#ads">Ads</A>.
         </P>
       </Section>
 
@@ -110,7 +110,8 @@ export default function PrivacyPolicy({ onBackToHome }: PrivacyPolicyProps) {
         <P>
           To show ads, Google's ad software may collect your device's advertising identifier, your approximate location
           (worked out from your internet address), information about which ads are shown and tapped, and diagnostic
-          information about the ad software. Google collects and uses this under{" "}
+          information about the ad software, such as crash logs and how well it's performing. Google collects and uses
+          this under{" "}
           <A href="https://policies.google.com/privacy">Google's privacy policy</A> and{" "}
           <A href="https://policies.google.com/technologies/partner-sites">
             how Google uses information from apps that use its services
